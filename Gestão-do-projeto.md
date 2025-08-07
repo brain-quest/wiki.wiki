@@ -21,3 +21,8 @@ Iniciado no mesmo dia do kick-off, o 1º sprint teve foco principal nas definiç
 Finalizado no dia 05/08, houve o transbordo de apenas uma subtarefa, o que causou o retorno da história para o backlog.   
 
 <img width="1000" height="140" alt="Captura de tela 2025-08-07 142915" src="https://github.com/user-attachments/assets/cf919337-a852-461e-91eb-cab95ad72349" />
+
+### Sprint 2
+Com reunião de planning realizada no dia 07/08, iniciou-se no dia nesse mesmo dia.   
+
+<img width="750" height="300" alt="inicio S2" src="https://github.com/user-attachments/assets/8e044ca3-9c48-432b-aa5e-ccf64dcbff37" />
