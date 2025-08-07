@@ -2,11 +2,12 @@
 
 ## **Nosso time**
 
-João Guilherme - Desenvolvedor Frontend   
+João Guilherme - Desenvolvedor Front-End   
 Lorena F. Izidoro - Líder de projeto e P.O   
-Luis Felipe Garcia - Desenvolvedor Frontend   
-Rebecca da Silva - Desenvolvedora Backend   
-Vitor Andrade - Desenvolvedor Backend   
+Luis Felipe Garcia - Desenvolvedor Front-End   
+Pedro de Oliveira Guimarães - Desenvolvedor Front-End   
+Rebecca da Silva - Desenvolvedora Back-End   
+Vitor Andrade - Desenvolvedor Back-End   
 
 ## **Timeline de desenvolvimento**
 
