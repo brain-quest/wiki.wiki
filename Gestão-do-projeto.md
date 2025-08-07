@@ -2,6 +2,12 @@
 
 ## **Nosso time**
 
+João Guilherme - Desenvolvedor Frontend   
+Lorena F. Izidoro - Líder de projeto e P.O   
+Luis Felipe Garcia - Desenvolvedor Frontend   
+Rebecca da Silva - Desenvolvedora Backend   
+Vitor Andrade - Desenvolvedor Backend   
+
 ## **Timeline de desenvolvimento**
 
 O projeto teve seu kick-off no dia 31/07 por meio de uma reunião online.
