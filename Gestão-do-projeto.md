@@ -5,7 +5,6 @@
 João Guilherme - Desenvolvedor Front-End   
 Lorena F. Izidoro - Líder de projeto e P.O   
 Luis Felipe Garcia - Desenvolvedor Front-End   
-Pedro de Oliveira Guimarães - Desenvolvedor Front-End   
 Rebecca da Silva - Desenvolvedora Back-End   
 Vitor Andrade - Desenvolvedor Back-End   
 
@@ -26,3 +25,8 @@ Finalizado no dia 05/08, houve o transbordo de apenas uma subtarefa, o que causo
 Com reunião de planning realizada no dia 07/08, iniciou-se no dia nesse mesmo dia.   
 
 <img width="750" height="300" alt="inicio S2" src="https://github.com/user-attachments/assets/8e044ca3-9c48-432b-aa5e-ccf64dcbff37" />
+
+Terminado no dia 17/08, foram concluídas 3 subtarefas da história PG10-14. Por isso, todas as histórias selecionadas para o sprint transbordaram e voltaram ao backlog.   
+
+<img width="600" height="400" alt="quadro fim S2" src="https://github.com/user-attachments/assets/67eecf7e-c013-4925-a4d9-3095c6bddacb" />
+<img width="600" height="270" alt="quadro fim S2 2" src="https://github.com/user-attachments/assets/498acd01-96cb-44f9-b7cc-222a7e31dd25" />
