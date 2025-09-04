@@ -6,7 +6,7 @@ Para o projeto do Brain-quest foram realizados 4 sprints, especificados na sess�
 ## **Nosso time**
 João Guilherme - Desenvolvedor Front-End   
 Lorena F. Izidoro - Líder de projeto e P.O   
-Luis Felipe Garcia - Desenvolvedor Front-End   
+Luis Felipe Garcia - Desenvolvedor Back-End   
 Rebecca da Silva - Desenvolvedora Back-End   
 Vitor Andrade - Desenvolvedor Back-End   
 
