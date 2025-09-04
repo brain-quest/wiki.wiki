@@ -2,6 +2,11 @@
 O Brain-quest é um divertido quiz de curiosidades gerais, perfeito para você testar seus conhecimentos. Desafie sua mente, busque sua maior pontuação e compartilhe com seus amigos! Vai encarar o desafio?   
 ### Como funciona?
 (escrever um pequeno tour/passo a passo do site)   
-(colocar uns prints)   
+(colocar uns prints)
+ 
+<img width="250" height="250" alt="icon" src="https://github.com/user-attachments/assets/e6d9d2be-45c6-458b-8843-21576a90768a" />
+<img width="250" height="250" alt="brain-quest logo" src="https://github.com/user-attachments/assets/f578ff6d-c939-480a-8059-ab6a1bb6811d" />
+
+  
 ### Motivação
-Quando nos reunimos como equipe nossa primeira pergunta foi: como fazer algo enxuto, mas que em contra partida fosse algo com funcionalidade e diversão agregada? Dessa forma, tivemos a concepção de um quiz, além da curiosidade que era compartilhada entre os integrantes sobre programas como esse, partindo desse pressuposto pensamos: como deixar um diferencial em relação aos quizzes já disponíveis no Brasil? Sendo assim, o que pensamos para o nosso diferencial foi - tornar um quiz para brasileiros sobre o Brasil com perguntas em inglês - já que esse nicho específico se encontrava até então pouco ou nada desbravo, e nisso encontramos a oportunidade de nos tornarmos diferentes em relação a grande massa de quizzes antes feitos.
+Quando nos reunimos como equipe, nossa primeira pergunta foi: como fazer algo enxuto, mas que em contra partida fosse algo com funcionalidade e diversão agregada? Dessa forma, tivemos a ideia de um quiz, pois existia uma curiosidade compartilhada entre os integrantes sobre programas como esse. Partindo disso, pensamos em como ter um diferencial em relação a outros quizzes já disponíveis e decidimos que faríamos um quiz para brasileiros sobre o Brasil, mas com perguntas em inglês, já que esse nicho específico se encontra até então pouco ou nada explorado. Assim, criamos uma maneira descontraída para os usuários (principalmente brasileiros) aprenderem mais sobre nosso país e, ao mesmo tempo, praticar uma língua estrangeira.
