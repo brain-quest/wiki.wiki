@@ -47,3 +47,17 @@ Desse modo, formou-se o seguinte gráfico de burndown pela quantidade de tickets
 <img width="800" height="320" alt="Captura de tela 2025-08-31 151356" src="https://github.com/user-attachments/assets/dc4309b3-8112-46cd-9ce7-f9959cf9a366" />
 
 ### Sprint 4
+Como se tratava do último sprint, uma abordagem diferente foi adotada: não houve reunião e foram selecionadas todas as histórias do backlog. O intuito foi implementar o maior número de funcionalidades possível antes do prazo final. Esse sprint iniciou-se no dia 31/08.   
+<img width="780" height="250" alt="image" src="https://github.com/user-attachments/assets/677fd600-3d1a-4d31-ba2e-01570febac1e" />   
+Finalizado no dia 08/09, foram concluídas 3 histórias, 2 estavam em andamento e 1 permaneceu pendente. Por isso, as três últimas transbordaram, retornando ao backlog.   
+<img width="700" height="370" alt="image" src="https://github.com/user-attachments/assets/3a62f0bc-6ba9-43db-952a-592f1ff9b439" />   
+Assim, formou-se o seguinte gráfico de burndown pela quantidade de tickets:   
+<img width="690" height="320" alt="image" src="https://github.com/user-attachments/assets/ceaadd90-ac1c-4166-8132-9f3540e143b1" />   
+
+### Dados finais
+Após a finalização dos sprints, o backlog final do sistema era o seguinte:   
+<img width="900" height="150" alt="image" src="https://github.com/user-attachments/assets/bc4874f2-234e-4caf-afb5-6a95bea46b63" />   
+Portanto, 5 histórias do backlog inicial foram completamente implementadas. Todos os sprints contaram com algum transbordo final, seja do requisito por completo ou de algumas subtarefas. Os sprints mais produtivos foram, com certeza, o terceiro e o quarto, já que em ambos foram finalizadas 50% ou mais das tarefas selecionadas. A figura a seguir é o diagrama de fluxo cumulativo de nossa equipe.   
+<img width="800" height="350" alt="Captura de tela 2025-09-08 155701" src="https://github.com/user-attachments/assets/561b1994-8c40-46c7-a222-f5cd052a5b46" />   
+Dessa forma, praticamente todo o planejamento inicial foi executado, com exceção de algumas funcionalidades menores que foram deixadas de lado para que fosse possível implementar as de maior prioridade.
+
