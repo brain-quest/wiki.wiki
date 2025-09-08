@@ -10,11 +10,11 @@ Aqui estarão listadas as histórias do projeto, juntamente com suas subtarefas 
 * Implementar a página
 * Hospedar   
 
-**Ler uma pergunta**   
-* Escolher data set - entregue
+**Ler uma pergunta - entregue**   
+* Escolher data set
 * Implementar no Back-End
 
-**Responder uma pergunta**   
+**Responder uma pergunta - entregue**   
 * Implementar campo de resposta para o usuário
 * Desenvolver funcionalidade de envio da resposta
 * Exibir confirmação de resposta enviada ao usuário
