@@ -1,5 +1,5 @@
 ### Quem somos?   
-O Brain-quest é um divertido quiz de curiosidades gerais, perfeito para você testar seus conhecimentos. Desafie sua mente, busque sua maior pontuação e compartilhe com seus amigos! Vai encarar o desafio?   
+O Brain Quest é um divertido quiz de curiosidades gerais, perfeito para você testar seus conhecimentos. Desafie sua mente, busque sua maior pontuação e compartilhe com seus amigos! Vai encarar o desafio?   
 ### Como funciona?
 (escrever um pequeno tour/passo a passo do site)   
 (colocar uns prints)
