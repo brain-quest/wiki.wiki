@@ -1,6 +1,17 @@
 ## **Projeto arquitetural**
+O sistema segue uma arquitetura em três camadas (apresentação, aplicação e dados), garantindo separação de responsabilidades e melhor manutenção. O front-end é responsável por exibir as perguntas e coletar as respostas do usuário. O back-end centraliza as regras de negócio, valida as respostas e calcula o score final, enquanto o banco de dados persiste usuários, perguntas, tentativas e resultados.
+* Arquitetura em camadas: Apresentação (navegador), Aplicação/API (regras de negócio), Dados (BD).
+* Fluxo básico: Usuário acessa quiz → API envia perguntas → usuário responde → API calcula score e salva no banco → retorna resultado.
+
 
 ## **Projeto de componentes**
+A API foi estruturada em controladores, serviços e repositórios, organizando cada parte da lógica. O QuizController expõe endpoints para iniciar e responder quizzes, enquanto o AuthController gerencia login e tokens JWT. O AdminModule é reservado a administradores e cuida do cadastro e edição de perguntas. No núcleo, o QuizService aplica regras de embaralhamento e seleção, e o ScoreService avalia as respostas e calcula o score.Para acesso ao banco, os repositórios (QuestionRepository e AttemptRepository) realizam operações de persistência de dados. Essa divisão facilita os testes e reduz o acoplamento entre as partes do sistema.
+* Quis_Controller: recebe requisições do usuário.
+* Quis_Service: regras do quiz e cálculo de score.
+* Question_Repository: gerencia perguntas no BD.
+* Attempt_Repository: grava tentativas e pontuação.
+* Admin_Module: CRUD de perguntas (do administrador).
+
 
 ## **Propriedades e princípios de projeto**
 O sistema aplica diversos princípios de engenharia de software e boas práticas de projeto:
