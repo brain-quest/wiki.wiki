@@ -1,7 +1,36 @@
 ## **Projeto arquitetural**
 O sistema segue uma arquitetura em três camadas (apresentação, aplicação e dados), garantindo separação de responsabilidades e melhor manutenção. O front-end é responsável por exibir as perguntas e coletar as respostas do usuário. O back-end centraliza as regras de negócio, valida as respostas e calcula o score final, enquanto o banco de dados persiste usuários, perguntas, tentativas e resultados.
 * Arquitetura em camadas: Apresentação (navegador), Aplicação/API (regras de negócio), Dados (BD).
+* Tecnologias usadas: HTML/CSS/JS no front, golang no back, PostgreSQL no banco.
 * Fluxo básico: Usuário acessa quiz → API envia perguntas → usuário responde → API calcula score e salva no banco → retorna resultado.
+### Modelo de Domínio (entidades principais)
+O sistema possui as entidades principais: Usuário, que realiza várias Tentativas; Pergunta, que possui várias Opções; e Resposta, que registra a escolha do usuário em uma tentativa. Esse modelo garante o vínculo entre usuários, perguntas, alternativas e pontuações.
+* Usuário (id, nome, email, papel)
+* Pergunta (id, texto, categoria, dificuldade)
+* Opção (id, texto, correta?)
+* Tentativa (id, usuário, data, score)
+* Resposta (id, tentativa, pergunta, opção)  
+
+Usuário --> Tentativa   
+Pergunta --> Opção   
+Tentativa --> Resposta   
+Resposta --> Pergunta   
+Resposta --> Opção   
+### Regras de Negócio
+O score é calculado pela razão entre acertos e total de questões. Cada tentativa corresponde a um conjunto de respostas. Apenas administradores podem cadastrar ou editar perguntas. Todo usuário recebe feedback ao final do quiz.
+* Score = (respostas corretas ÷ total) × 100.
+* Tentativa = um conjunto de respostas.
+* Apenas administradores podem cadastrar perguntas.
+* Usuário recebe feedback ao final do quiz.
+### Fluxos principais
+1.	Jogar:   
+GET /quizzes/{id}/questions → cliente apresenta perguntas → usuário responde → POST /attempts com {pergunta, opção} → API valida, calcula score, salva tentativa → retorna score + feedback.
+2.	Administrar perguntas:   
+POST/PUT/DELETE /questions (ADMIN) → validação de pelo menos uma opção correta por pergunta → versionamento simples (opcional).
+3.	Autenticar:   
+POST /auth/login → retorna JWT → usado nos endpoints protegidos.
+
+
 
 
 ## **Projeto de componentes**
