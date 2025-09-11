@@ -30,9 +30,6 @@ POST/PUT/DELETE /questions (ADMIN) → validação de pelo menos uma opção cor
 3.	Autenticar:   
 POST /auth/login → retorna JWT → usado nos endpoints protegidos.
 
-
-
-
 ## **Projeto de componentes**
 A API foi estruturada em controladores, serviços e repositórios, organizando cada parte da lógica. O QuizController expõe endpoints para iniciar e responder quizzes, enquanto o AuthController gerencia login e tokens JWT. O AdminModule é reservado a administradores e cuida do cadastro e edição de perguntas. No núcleo, o QuizService aplica regras de embaralhamento e seleção, e o ScoreService avalia as respostas e calcula o score.Para acesso ao banco, os repositórios (QuestionRepository e AttemptRepository) realizam operações de persistência de dados. Essa divisão facilita os testes e reduz o acoplamento entre as partes do sistema.
 * Quis_Controller: recebe requisições do usuário.
@@ -40,6 +37,10 @@ A API foi estruturada em controladores, serviços e repositórios, organizando c
 * Question_Repository: gerencia perguntas no BD.
 * Attempt_Repository: grava tentativas e pontuação.
 * Admin_Module: CRUD de perguntas (do administrador).
+
+Diagrama UML de componentes:   
+
+<img width="800" height="400" alt="WhatsApp Image 2025-09-10 at 21 44 16-convertido-de-jpeg" src="https://github.com/user-attachments/assets/d2d53631-75c8-49f0-826f-2331acbb5de5" />
 
 
 ## **Propriedades e princípios de projeto**
